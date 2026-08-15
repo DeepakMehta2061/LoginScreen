@@ -19,10 +19,26 @@ class HomePage extends StatelessWidget {
         backgroundColor: const Color.fromARGB(255, 0, 126, 230),
       ),
       body: Center(
-        child: Text("Hello $email!",
-          style: TextStyle(fontSize: 24,
-            fontWeight: FontWeight.bold,
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          crossAxisAlignment: CrossAxisAlignment.center,
+          children: [
+          Text("Hello $email!",
+            style: TextStyle(fontSize: 24,
+              fontWeight: FontWeight.bold,
+            ),
           ),
+          SizedBox(height: 16),
+          Text("Welcome to the Home Page!"),
+
+          SizedBox(height: 16),
+          ElevatedButton(
+            onPressed: () {
+              Navigator.pop(context);
+            },
+            child: const Text('Logout'),
+          ),
+        ],
         ),
       ),
     );
